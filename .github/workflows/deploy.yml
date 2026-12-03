@@ -2,7 +2,7 @@ name: Publicar en GitHub Pages
 
 on:
   push:
-    branches: [main]
+    branches: [main, claude/magical-goodall-7guor2]
   workflow_dispatch:
 
 permissions:
